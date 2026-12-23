@@ -1,0 +1,2 @@
+id,supplier,role,name,ram,ssd,gpu,price,gst,stock,days,warranty,annual_cost,performance,city,valid_until,reference
+HYD-DEV-UPLOAD,Coastal Devices (demo),developer,Developer Plus,16,512,0,55750,18,45,12,36,4700,68,Hyderabad,2027-01-31,DEMO-UPLOAD/2

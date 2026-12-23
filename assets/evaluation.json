@@ -1,0 +1,191 @@
+{
+  "scope": "Synthetic regression checks, not market benchmarks. Values in integer paise.",
+  "checks": [
+    {
+      "name": "economy is independently verified",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "balanced is independently verified",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "performance is independently verified",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "resilient is independently verified",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Economy minimizes acquisition cost",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Balanced minimizes modelled ownership cost",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Performance maximizes sample score",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Resilient lowers worst supplier exposure",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Greedy baseline exposes vendor-cap violation",
+      "passed": true,
+      "details": [
+        "Single-vendor laptop spend cap exceeded"
+      ]
+    },
+    {
+      "name": "Budget failure has exact modelled minimum",
+      "passed": true,
+      "details": 318895000
+    },
+    {
+      "name": "Impossible deadline distinguished from budget failure",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Noncompliant and expired demo quotes excluded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Visakhapatnam regional plan is valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Pune regional plan is valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Chennai regional plan is valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Bengaluru regional plan is valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Supplier outage is counted correctly",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Unchanged scenario preserves allocations",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Replan excludes disrupted supplier",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Unavailable locked line cannot be silently replaced",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "developer expected policy in top 3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "data expected policy in top 3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "business expected policy in top 3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "manager expected policy in top 3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Repeat query reuses embedding cache",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "passed": 25,
+  "total": 25,
+  "plans": {
+    "economy": {
+      "cost": 318895000,
+      "tco": 419215000,
+      "performance": 2853,
+      "worst_supplier_units": 31,
+      "status": "OPTIMAL",
+      "backend": "highs"
+    },
+    "balanced": {
+      "cost": 319190000,
+      "tco": 418970000,
+      "performance": 2840,
+      "worst_supplier_units": 32,
+      "status": "OPTIMAL",
+      "backend": "highs"
+    },
+    "performance": {
+      "cost": 409401000,
+      "tco": 489621000,
+      "performance": 4180,
+      "worst_supplier_units": 39,
+      "status": "OPTIMAL",
+      "backend": "highs"
+    },
+    "resilient": {
+      "cost": 332878000,
+      "tco": 429208000,
+      "performance": 3314,
+      "worst_supplier_units": 14,
+      "status": "OPTIMAL",
+      "backend": "highs"
+    }
+  },
+  "baseline": {
+    "cost": 314470000,
+    "verification": {
+      "passed": false,
+      "errors": [
+        "Single-vendor laptop spend cap exceeded"
+      ],
+      "recomputed_cost": 314470000,
+      "recomputed_tco": 418570000
+    }
+  },
+  "supplier_outage": {
+    "supplier": "Deccan Office Systems (demo)",
+    "shortage_by_plan": {
+      "economy": 31,
+      "balanced": 32,
+      "performance": 0,
+      "resilient": 14
+    }
+  },
+  "policy_query_hit_at_3": 1.0,
+  "vector_backend": "numpy",
+  "vector_mode": "hashed lexical vectors"
+}

@@ -1,0 +1,17 @@
+digraph InfraPlan {
+  graph [bgcolor="#f5f8f7", rankdir=TB, pad=0.35, nodesep=0.35, ranksep=0.38, fontname="DejaVu Sans", label="InfraPlan  /  decision workflow", labelloc=t, fontsize=20, fontcolor="#15343f"];
+  node [shape=box, style="rounded,filled", fillcolor=white, color="#aac4c1", fontname="DejaVu Sans", fontsize=11, fontcolor="#15343f", margin="0.18,0.12"];
+  edge [color="#69868b", arrowsize=0.7, fontname="DejaVu Sans", fontsize=9, fontcolor="#46616a"];
+  brief [label="Business brief / structured form"];
+  quotes [label="CSV / XLSX quotations\nFictional regional catalogue"];
+  extraction [label="Validated requirements\nOffline parser / optional LLM", fillcolor="#e4f2ef"];
+  retrieval [label="Evidence retrieval\nBM25 + FAISS (or NumPy)\nVersioned embedding cache", fillcolor="#e4f2ef"];
+  eligible [label="Complete eligible catalogue\nWorkload, stock, warranty, expiry"];
+  solver [label="Integer optimization\nCP-SAT / SciPy HiGHS\nCost, TCO, performance, resilience", fillcolor="#dcecea"];
+  verify [label="Independent plan checks\nQuantities, money, policy and citations", fillcolor="#e4f2ef"];
+  workspace [label="Plan comparison and review\nStress test / minimum-change replan"];
+  report [label="Versioned SQLite snapshots\nBOQ / XLSX export / source evidence"];
+  brief -> extraction; quotes -> eligible; quotes -> retrieval; extraction -> eligible; extraction -> retrieval;
+  eligible -> solver; solver -> verify; verify -> workspace; retrieval -> workspace [label="ranked evidence", constraint=false]; workspace -> report; workspace -> solver [label="replan", constraint=false, style=dashed];
+  {rank=same; brief; quotes} {rank=same; retrieval; eligible}
+}
