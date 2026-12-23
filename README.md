@@ -6,6 +6,12 @@ A procurement planning workspace for an Indian office IT setup. It converts work
 
 Independent AI-assisted portfolio project. The bundled suppliers, prices, tax assumptions, product scores and internal policies are fictional. No former employer or customer data is included.
 
+## Application preview
+
+![InfraPlan planning workspace](assets/dashboard.png)
+
+[View mobile layout](assets/mobile.png)
+
 ## What it solves
 
 A procurement team needs devices for developers, a data team, HR/finance and managers. The cheapest item is not necessarily compatible, available on time or acceptable under a supplier concentration policy. InfraPlan separates interpretation and retrieval from mathematical decisions and arithmetic. It also shows what happens to an existing plan when a supplier becomes unavailable.
@@ -81,7 +87,15 @@ python -m scripts.browser_smoke --screenshots assets
 
 For the native-path check: `python -m scripts.evaluate --backend cp-sat --vector faiss`. The CI workflow explicitly requires both dependencies and exercises browser interactions. The browser script creates real screenshots when it succeeds; no fabricated screenshot is bundled.
 
-**Local release evidence:** 80 tests passed, 2 native-dependency tests skipped; 25/25 offline evaluation checks and the real Uvicorn HTTP smoke test passed. Native FAISS, native CP-SAT, browser interaction, hosted CI, live OpenAI and Docker build still require verification. See [validation record](docs/validation.md).
+**Validation results:** 82 automated tests passed, including
+native FAISS and OR-Tools CP-SAT tests. All 25 offline
+evaluation checks passed using the native backends.
+FastAPI HTTP testing, browser testing, desktop and mobile
+layouts, Excel export and GitHub Actions CI were validated.
+
+Live OpenAI integration and Docker execution remain pending.
+
+See [validation record](docs/validation.md).
 
 ## Repository layout
 

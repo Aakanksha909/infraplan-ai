@@ -1,5 +1,25 @@
 # Validation record
+## GitHub Codespaces and CI validation
 
+| Check | Result |
+|---|---|
+| Automated tests | 82/82 passed |
+| Native FAISS retrieval | Passed |
+| OR-Tools CP-SAT | Passed |
+| Native offline evaluation | 25/25 passed |
+| Desktop and mobile browser tests | Passed |
+| Excel export and arithmetic verification | Passed |
+| GitHub Actions CI | Passed |
+| Live OpenAI integration | Pending |
+| Docker execution | Pending |
+
+Application screenshots were captured from the running
+FastAPI application. The exported Balanced plan was
+independently checked for quantities, line amounts,
+acquisition cost and three-year ownership cost.
+
+All results relate to the synthetic portfolio dataset,
+not real-world procurement savings.
 ## Executed in the build environment
 
 | Check | Result |
